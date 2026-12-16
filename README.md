@@ -17,11 +17,10 @@ SpendOptix.ai sells premium Indian OTT, CTV, and regional ad inventory as curate
 
 | Deliverable | Type | What It Covers |
 | :--- | :--- | :--- |
-| **[SpendOptix_PM_Submission.pdf](SpendOptix_PM_Submission.pdf)** | 2-Page Executive Memo | Task 1 (top 5 ranked issues & assumptions), Task 2 (live verification), Task 3 (planner search & ranking design), and AI transparency note. |
+| **[SpendOptix_PM_Submission.pdf](SpendOptix_PM_Submission.pdf)** ([Download PDF](https://raw.githubusercontent.com/Rubel286/spendoptix-pm-takehome/main/SpendOptix_PM_Submission.pdf)) | 2-Page Executive Memo | Task 1 (top 5 ranked issues & assumptions), Task 2 (live verification), Task 3 (planner search & ranking design), and AI transparency note. |
 | **[cleaned_inventory.csv](cleaned_inventory.csv)** | Cleaned Dataset (16x13) | Standardized, deduplicated inventory with `audit_status`, `issues_detected`, and `cleaning_assumptions`. |
 | **[raw_inventory.csv](raw_inventory.csv)** | Raw Dataset (16x8) | Verbatim 16-row export extracted from the assignment PDF. |
 | **[audit_and_verify.py](audit_and_verify.py)** | Python Audit Script | Automated schema checks, fuzzy duplicate detection, audience math validation, and live `ads.txt` / `app-ads.txt` parser. |
-| **[requirements.txt](requirements.txt)** | Dependencies | Python packages required to run `audit_and_verify.py` inside a local `.venv`. |
 | **[verification_logs/](verification_logs/)** | Raw Evidence (20 files) | Saved HTTP snapshots (`ads.txt`, `app-ads.txt`, `sellers.json`, Play Store listings, publisher HTML) and `live_audit_summary.json`. |
 
 ## Reproduce the Audit
