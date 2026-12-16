@@ -1,0 +1,7 @@
+pandas
+requests
+beautifulsoup4
+pypdf
+fpdf2
+python-docx
+markdown

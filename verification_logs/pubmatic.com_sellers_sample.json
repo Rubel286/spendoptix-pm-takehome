@@ -1,0 +1,56 @@
+[
+  {
+    "seller_id": "155977",
+    "name": "NDTV Convergence Limited",
+    "domain": "ndtv.com",
+    "seller_type": "PUBLISHER"
+  },
+  {
+    "seller_id": "156914",
+    "name": "NDTV Convergence (via EB)",
+    "domain": "ndtv.com",
+    "seller_type": "PUBLISHER"
+  },
+  {
+    "seller_id": "156995",
+    "name": "DB Corp Ltd. - Dainik Bhaskar Group (via EB)",
+    "domain": "google.com",
+    "seller_type": "INTERMEDIARY"
+  },
+  {
+    "seller_id": "158451",
+    "name": "NDTV Convergence Limited",
+    "domain": "ndtv.com",
+    "seller_type": "PUBLISHER"
+  },
+  {
+    "seller_id": "159886",
+    "name": "NDTV Convergence",
+    "domain": "ndtv.com",
+    "seller_type": "PUBLISHER"
+  },
+  {
+    "seller_id": "160630",
+    "name": "NDTV Convergence Limited",
+    "domain": "ndtv.com",
+    "seller_type": "PUBLISHER"
+  },
+  {
+    "seller_id": "162091",
+    "name": "NDTV Convergence Limited",
+    "domain": "ndtv.com",
+    "seller_type": "PUBLISHER"
+  },
+  {
+    "seller_id": "163510",
+    "name": "NDTV",
+    "domain": "ndtv.com",
+    "seller_type": "PUBLISHER"
+  },
+  {
+    "seller_id": "168585",
+    "name": "NDTV",
+    "domain": "whtvr.ai",
+    "seller_type": "INTERMEDIARY"
+  }
+]

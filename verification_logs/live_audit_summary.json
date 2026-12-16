@@ -1,0 +1,213 @@
+{
+  "ndtv.com": {
+    "url": "https://www.ndtv.com/ads.txt",
+    "status": 200,
+    "valid": true,
+    "direct": 249,
+    "reseller": 648,
+    "top_direct_ssps": [
+      [
+        "google.com",
+        19
+      ],
+      [
+        "triplelift.com",
+        14
+      ],
+      [
+        "pubmatic.com",
+        13
+      ],
+      [
+        "taboola.com",
+        12
+      ],
+      [
+        "onetag.com",
+        11
+      ]
+    ]
+  },
+  "ndtv.in": {
+    "url": "https://ndtv.in/ads.txt",
+    "status": 200,
+    "valid": true,
+    "direct": 249,
+    "reseller": 648,
+    "top_direct_ssps": [
+      [
+        "google.com",
+        19
+      ],
+      [
+        "triplelift.com",
+        14
+      ],
+      [
+        "pubmatic.com",
+        13
+      ],
+      [
+        "taboola.com",
+        12
+      ],
+      [
+        "onetag.com",
+        11
+      ]
+    ]
+  },
+  "ndtv_app": {
+    "url": "https://www.ndtv.com/app-ads.txt",
+    "status": 200,
+    "valid": true,
+    "direct": 144,
+    "reseller": 330,
+    "top_direct_ssps": [
+      [
+        "taboola.com",
+        12
+      ],
+      [
+        "google.com",
+        9
+      ],
+      [
+        "pubmatic.com",
+        9
+      ],
+      [
+        "onetag.com",
+        8
+      ],
+      [
+        "rubiconproject.com",
+        7
+      ]
+    ]
+  },
+  "bhaskar.com": {
+    "url": "https://www.bhaskar.com/ads.txt",
+    "status": 200,
+    "valid": true,
+    "direct": 238,
+    "reseller": 689,
+    "top_direct_ssps": [
+      [
+        "google.com",
+        12
+      ],
+      [
+        "onetag.com",
+        11
+      ],
+      [
+        "lijit.com",
+        11
+      ],
+      [
+        "rubiconproject.com",
+        9
+      ],
+      [
+        "themediagrid.com",
+        8
+      ]
+    ]
+  },
+  "bhaskar_app": {
+    "url": "https://www.bhaskar.com/app-ads.txt",
+    "status": 200,
+    "valid": true,
+    "direct": 12,
+    "reseller": 15,
+    "top_direct_ssps": [
+      [
+        "rubiconproject.com",
+        2
+      ],
+      [
+        "inmobi.com",
+        2
+      ],
+      [
+        "facebook.com",
+        2
+      ],
+      [
+        "onetag.com",
+        2
+      ],
+      [
+        "google.com",
+        1
+      ]
+    ]
+  },
+  "whatsapp.com": {
+    "url": "https://www.whatsapp.com/ads.txt",
+    "status": 400,
+    "valid": false,
+    "direct": 0,
+    "reseller": 0,
+    "top_direct_ssps": []
+  },
+  "way2news_app": {
+    "url": "https://way2news.com/app-ads.txt",
+    "status": 200,
+    "valid": true,
+    "direct": 1176,
+    "reseller": 6820,
+    "top_direct_ssps": [
+      [
+        "google.com",
+        81
+      ],
+      [
+        "taboola.com",
+        63
+      ],
+      [
+        "onetag.com",
+        42
+      ],
+      [
+        "rubiconproject.com",
+        37
+      ],
+      [
+        "lijit.com",
+        30
+      ]
+    ]
+  },
+  "sarkariresult.com": {
+    "url": "https://www.sarkariresult.com/ads.txt",
+    "status": 200,
+    "valid": true,
+    "direct": 229,
+    "reseller": 797,
+    "top_direct_ssps": [
+      [
+        "google.com",
+        21
+      ],
+      [
+        "pubmatic.com",
+        11
+      ],
+      [
+        "onetag.com",
+        11
+      ],
+      [
+        "themediagrid.com",
+        9
+      ],
+      [
+        "rubiconproject.com",
+        7
+      ]
+    ]
+  }
+}

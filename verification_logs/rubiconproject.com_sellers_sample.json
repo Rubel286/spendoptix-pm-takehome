@@ -1,0 +1,21 @@
+[
+  {
+    "seller_id": "9144",
+    "name": "DB Corp Ltd - Digital Division",
+    "domain": "dainikbhaskar.com",
+    "seller_type": "PUBLISHER"
+  },
+  {
+    "seller_id": "11990",
+    "name": "NDTV Convergence Ltd.",
+    "domain": "ndtv.com",
+    "seller_type": "PUBLISHER"
+  },
+  {
+    "seller_id": "18796",
+    "name": "Google",
+    "domain": "google.com",
+    "seller_type": "INTERMEDIARY",
+    "comment": "Bhaskar Group - Exchange Bidding"
+  }
+]
